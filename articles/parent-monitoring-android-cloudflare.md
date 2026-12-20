@@ -284,6 +284,8 @@ GitHubにPushすると、自動で以下の検証が走ります。
 
 調査の結果、Androidにはアプリの利用頻度によってバックグラウンド処理を制限する [`App Standby Buckets`](https://developer.android.com/topic/performance/appstandby?hl=ja) という仕組みがあるようで、これによって処理がストップしていました。
 
+https://developer.android.com/topic/performance/appstandby?hl=ja
+
 本人の了承を取り、今回作成したアプリをバッテリー最適化の対象から除外することで解決しました。
 
 ## おわりに
